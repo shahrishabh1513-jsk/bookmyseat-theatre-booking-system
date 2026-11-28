@@ -25,6 +25,9 @@ const SOON=[
  {id:104,t:'Avengers: Doomsday',date:'2026-12-17',g:['Action','Sci-fi'],l:'English',c:['#2a6fd1','#10102a'],desc:'Earth\'s mightiest heroes face their darkest day.'},
  {id:105,t:'King',date:'2026-12-24',g:['Action','Thriller'],l:'Hindi',c:['#6d6d78','#101014'],desc:'A ruthless rise to power with no room for mercy.'},
  {id:106,t:'Jumanji: Open World',date:'2026-12-25',g:['Adventure','Comedy'],l:'English',c:['#2f9a4a','#0e2a22'],desc:'The game is bigger than ever and so are the stakes.'}];
+/* Poster paths. Edit here to change any file name/extension. */
+const IMG={1:'image/m1.jpg',2:'image/m2.jpg',3:'image/m3.jpg',4:'image/m4.webp',5:'image/m5.jpg',6:'image/m6.jpg',7:'image/m7.jpg',8:'image/m8.jpg',9:'image/m9.jpg',10:'image/m10.jpg',11:'image/m11.jpg',
+ 101:'image/cm1.jpg',102:'image/cm2.jpg',103:'image/cm3.jpg',104:'image/cm4.jpg',105:'image/cm5.webp',106:'image/cm6.avif'};
 const ALL=[...MOVIES,...SOON], byId=id=>ALL.find(m=>m.id==id);
 const THEATRES=[
  {n:'Aurum Grand',s:'Screen 1',am:'Dolby Atmos · Recliner lounge · Food to seat',t:['10:00','13:15','16:30','19:45','22:30']},
@@ -61,8 +64,8 @@ function poster(m,extra=''){
   w.forEach(x=>{if((cur+' '+x).trim().length>11&&cur){lines.push(cur);cur=x}else cur=(cur+' '+x).trim()});lines.push(cur);
   const y0=300-(lines.length-1)*17;
   const tx=lines.slice(0,5).map((l,i)=>`<text x="150" y="${y0+i*34}" text-anchor="middle" font-family="Playfair Display,serif" font-weight="800" font-size="${l.length>10?27:31}" fill="#F8F5EF">${esc(l.toUpperCase())}</text>`).join('');
-  const slug=m.t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
-  return `<div class="poster">${extra}<svg viewBox="0 0 300 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><radialGradient id="${id}r"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="300" height="450" fill="url(#${id})"/><circle cx="${60+hash(m.t)%180}" cy="120" r="120" fill="url(#${id}r)"/><path d="M0 250 L90 170 L160 230 L230 150 L300 235 V450 H0Z" fill="#000" opacity=".28"/>${tx}<text x="150" y="410" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" letter-spacing="3" fill="#E9D8B4">${esc(m.g.join(' • ').toUpperCase())}</text></svg><img src="image/posters/${slug}.jpg" alt="${esc(m.t)} poster" loading="lazy" onerror="this.remove()"></div>`;
+  const src=IMG[(ALL.find(x=>x.t===m.t)||{}).id];
+  return `<div class="poster">${extra}<svg viewBox="0 0 300 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><radialGradient id="${id}r"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="300" height="450" fill="url(#${id})"/><circle cx="${60+hash(m.t)%180}" cy="120" r="120" fill="url(#${id}r)"/><path d="M0 250 L90 170 L160 230 L230 150 L300 235 V450 H0Z" fill="#000" opacity=".28"/>${tx}<text x="150" y="410" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" letter-spacing="3" fill="#E9D8B4">${esc(m.g.join(' • ').toUpperCase())}</text></svg>${src?`<img src="${src}" alt="${esc(m.t)} poster" loading="lazy" onerror="this.remove()">`:''}</div>`;
 }
 
 /* ---------- ROUTER ---------- */
