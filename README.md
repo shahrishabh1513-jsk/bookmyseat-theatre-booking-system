@@ -41,7 +41,7 @@
 <div align="center">
 
 <a href="https://shahrishabh1513-jsk.github.io/bookmyseat-theatre-booking-system/">
-  <img src="https://api.microlink.io/?url=https%3A%2F%2Fshahrishabh1513-jsk.github.io%2Fbookmyseat-theatre-booking-system%2F&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1440&viewport.height=800" width="92%" alt="BookMySeat Live Preview"/>
+  <img src="https://github.com/user-attachments/assets/9f8223b8-482e-4709-a771-c4877e22ed63" width="92%" alt="BookMySeat Live Preview"/>
 </a>
 
 **👆 Click the preview to open the live website**
@@ -65,35 +65,6 @@ flowchart LR
     D --> E([✅ Confirmation])
     E --> F([📒 My Bookings])
 ```
-
----
-
-## 📸 Screenshots
-
-<div align="center">
-
-### 🏠 Home
-
-<img src="https://github.com/user-attachments/assets/cdac31de-97a1-49dd-a0a9-b4dccbe2e6f4" width="49%" alt="Home page"/>
-<img src="https://github.com/user-attachments/assets/05341e9d-3486-4cfc-a879-1b4bcf958961" width="49%" alt="Home page - movies"/>
-
-<img src="https://github.com/user-attachments/assets/1de4a831-6eb3-44d5-8c38-24b5a0c69ff7" width="70%" alt="Home page - offers"/>
-
-### 💺 Seat Selection
-
-<img src="https://github.com/user-attachments/assets/91858750-5b4e-49f9-9f5d-65e8392e1c1f" width="85%" alt="Seat selection"/>
-
-### 💳 Payment
-
-<img src="https://github.com/user-attachments/assets/639d4c6c-daf4-466c-8745-56844372f322" width="85%" alt="Payment page"/>
-
-### ✅ Booking Success
-
-<img src="https://github.com/user-attachments/assets/5e92e119-6356-48e2-beb0-8b03fd6a6edb" width="85%" alt="Booking success"/>
-
-</div>
-
----
 
 ## ✨ Features
 
