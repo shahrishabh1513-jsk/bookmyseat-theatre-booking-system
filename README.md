@@ -23,15 +23,11 @@
 <a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system"><img src="https://img.shields.io/badge/📂_SOURCE-GitHub_Repo-F5B700?style=for-the-badge&labelColor=0B0B10&logo=github&logoColor=white"/></a>
 <a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system/stargazers"><img src="https://img.shields.io/badge/⭐_STAR-Support_This_Repo-00D4B1?style=for-the-badge&labelColor=0B0B10"/></a>
 
-<br/><br/>
-
 ![HTML5](https://img.shields.io/badge/HTML5-FF1A1A?style=flat-square&logo=html5&logoColor=white&labelColor=0B0B10)
 ![CSS3](https://img.shields.io/badge/CSS3-FF6B4A?style=flat-square&logo=css3&logoColor=white&labelColor=0B0B10)
 ![JavaScript](https://img.shields.io/badge/Vanilla_JS-F5B700?style=flat-square&logo=javascript&logoColor=0B0B10&labelColor=0B0B10)
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-00D4B1?style=flat-square&labelColor=0B0B10)
 ![Status](https://img.shields.io/badge/Status-Completed-00D4B1?style=flat-square&labelColor=0B0B10)
-
-<br/>
 
 <a href="#-live-preview"><img src="https://img.shields.io/badge/🌐_Live_Preview-FF1A1A?style=for-the-badge"/></a>
 <a href="#-features"><img src="https://img.shields.io/badge/✨_Features-FF6B4A?style=for-the-badge"/></a>
@@ -39,8 +35,6 @@
 <a href="#-run-locally"><img src="https://img.shields.io/badge/🚀_Run_Locally-00D4B1?style=for-the-badge"/></a>
 <a href="#-roadmap"><img src="https://img.shields.io/badge/🔮_Roadmap-FF1A1A?style=for-the-badge"/></a>
 <a href="#-author"><img src="https://img.shields.io/badge/👨‍💻_Author-FF6B4A?style=for-the-badge"/></a>
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF1A1A,50:FF6B4A,100:F5B700&height=4" width="100%" alt=""/>
 
