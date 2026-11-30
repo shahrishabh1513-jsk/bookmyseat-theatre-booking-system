@@ -19,8 +19,11 @@
 
 <div align="center">
 
-[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-Open_Website-FF1A1A?style=for-the-badge&labelColor=0B0B10)](https://shahrishabh1513-jsk.github.io/bookmyseat-theatre-booking-system/)
-[![Repository](https://img.shields.io/badge/📂_SOURCE-GitHub_Repo-F5B700?style=for-the-badge&labelColor=0B0B10&logo=github&logoColor=white)](https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system)
+<a href="https://shahrishabh1513-jsk.github.io/bookmyseat-theatre-booking-system/"><img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Open_Website-FF1A1A?style=for-the-badge&labelColor=0B0B10"/></a>
+<a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system"><img src="https://img.shields.io/badge/📂_SOURCE-GitHub_Repo-F5B700?style=for-the-badge&labelColor=0B0B10&logo=github&logoColor=white"/></a>
+<a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system/stargazers"><img src="https://img.shields.io/badge/⭐_STAR-Support_This_Repo-00D4B1?style=for-the-badge&labelColor=0B0B10"/></a>
+
+<br/><br/>
 
 ![HTML5](https://img.shields.io/badge/HTML5-FF1A1A?style=flat-square&logo=html5&logoColor=white&labelColor=0B0B10)
 ![CSS3](https://img.shields.io/badge/CSS3-FF6B4A?style=flat-square&logo=css3&logoColor=white&labelColor=0B0B10)
@@ -28,7 +31,16 @@
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-00D4B1?style=flat-square&labelColor=0B0B10)
 ![Status](https://img.shields.io/badge/Status-Completed-00D4B1?style=flat-square&labelColor=0B0B10)
 
-[**Live Preview**](#-live-preview) • [**Screenshots**](#-screenshots) • [**Features**](#-features) • [**Tech Stack**](#%EF%B8%8F-tech-stack) • [**Run Locally**](#-run-locally) • [**Roadmap**](#-roadmap) • [**Author**](#-author)
+<br/>
+
+<a href="#-live-preview"><img src="https://img.shields.io/badge/🌐_Live_Preview-FF1A1A?style=for-the-badge"/></a>
+<a href="#-features"><img src="https://img.shields.io/badge/✨_Features-FF6B4A?style=for-the-badge"/></a>
+<a href="#%EF%B8%8F-tech-stack"><img src="https://img.shields.io/badge/🛠️_Tech_Stack-F5B700?style=for-the-badge"/></a>
+<a href="#-run-locally"><img src="https://img.shields.io/badge/🚀_Run_Locally-00D4B1?style=for-the-badge"/></a>
+<a href="#-roadmap"><img src="https://img.shields.io/badge/🔮_Roadmap-FF1A1A?style=for-the-badge"/></a>
+<a href="#-author"><img src="https://img.shields.io/badge/👨‍💻_Author-FF6B4A?style=for-the-badge"/></a>
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF1A1A,50:FF6B4A,100:F5B700&height=4" width="100%" alt=""/>
 
@@ -46,7 +58,8 @@
 
 **👆 Click the preview to open the live website**
 
-[![Open Live Project](https://img.shields.io/badge/▶_OPEN_LIVE_PROJECT-shahrishabh1513--jsk.github.io-FF1A1A?style=for-the-badge&labelColor=0B0B10)](https://shahrishabh1513-jsk.github.io/bookmyseat-theatre-booking-system/)
+<a href="https://shahrishabh1513-jsk.github.io/bookmyseat-theatre-booking-system/"><img src="https://img.shields.io/badge/▶_OPEN_LIVE_PROJECT-shahrishabh1513--jsk.github.io-FF1A1A?style=for-the-badge&labelColor=0B0B10"/></a>
+<a href="https://shahrishabh1513-jsk.github.io/bookmyseat-theatre-booking-system/"><img src="https://img.shields.io/badge/🎟️_BOOK_A_SEAT-Try_It_Now-F5B700?style=for-the-badge&labelColor=0B0B10"/></a>
 
 </div>
 
@@ -179,9 +192,10 @@ Then visit **http://localhost:5500**. No build tools or dependencies needed.
 
 **Rishabh A. Shah**
 
-[![GitHub](https://img.shields.io/badge/GitHub-shahrishabh1513--jsk-0B0B10?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahrishabh1513-jsk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishabh_Shah-FF1A1A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0B10)](https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/)
-[![Email](https://img.shields.io/badge/Email-shahrishu151@gmail.com-F5B700?style=for-the-badge&logo=gmail&logoColor=0B0B10&labelColor=0B0B10)](mailto:shahrishu151@gmail.com)
+<a href="https://rishabh-shah-portfolio.netlify.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-rishabh--shah--portfolio-F5B700?style=for-the-badge&labelColor=0B0B10"/></a>
+<a href="https://github.com/shahrishabh1513-jsk"><img src="https://img.shields.io/badge/GitHub-shahrishabh1513--jsk-0B0B10?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/rishabh-alpeshabhai-shah-91b9072a6/"><img src="https://img.shields.io/badge/LinkedIn-Rishabh_Shah-FF1A1A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0B10"/></a>
+<a href="mailto:shahrishu1515@gmail.com"><img src="https://img.shields.io/badge/Email-shahrishu1515@gmail.com-00D4B1?style=for-the-badge&logo=gmail&logoColor=0B0B10&labelColor=0B0B10"/></a>
 
 </div>
 
@@ -191,9 +205,13 @@ Then visit **http://localhost:5500**. No build tools or dependencies needed.
 
 If you like this project, please:
 
-⭐ **Star** the repository &nbsp;•&nbsp; 🍴 **Fork** it &nbsp;•&nbsp; 💬 **Share feedback**
-
 <div align="center">
+
+<a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system/stargazers"><img src="https://img.shields.io/badge/⭐_STAR-This_Repository-F5B700?style=for-the-badge&labelColor=0B0B10"/></a>
+<a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system/fork"><img src="https://img.shields.io/badge/🍴_FORK-Build_On_It-FF6B4A?style=for-the-badge&labelColor=0B0B10"/></a>
+<a href="https://github.com/shahrishabh1513-jsk/bookmyseat-theatre-booking-system/issues/new"><img src="https://img.shields.io/badge/💬_FEEDBACK-Open_An_Issue-00D4B1?style=for-the-badge&labelColor=0B0B10"/></a>
+
+<br/><br/>
 
 **Thank you for visiting BookMySeat** 🎟️
 *Built with ❤️ by Rishabh A. Shah*
